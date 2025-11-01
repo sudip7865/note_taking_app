@@ -1,0 +1,11 @@
+#ignore flaskenv
+.flaskenv
+
+.vscode
+
+#for pyenv versions
+.python-version
+
+/uploads
+
+/uploads/*.html
